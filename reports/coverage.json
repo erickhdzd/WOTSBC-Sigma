@@ -1,0 +1,575 @@
+{
+  "suite": {
+    "suite": "dsaw-sigma",
+    "version": "1.0.0",
+    "quick": false,
+    "seed": 20261106,
+    "passed": 104,
+    "failed": 0
+  },
+  "threats": [
+    {
+      "id": "ATK-01",
+      "title": "Forward-extension forgery on a WOTS variant without checksum",
+      "class": "forgery",
+      "tests": [
+        "B01",
+        "B02",
+        "B03",
+        "B04",
+        "B05",
+        "B06",
+        "B07",
+        "D10",
+        "D11"
+      ],
+      "tests_passed": 9,
+      "ai": [
+        "distinguish"
+      ],
+      "ai_reports_missing": [],
+      "status": "covered"
+    },
+    {
+      "id": "ATK-02",
+      "title": "Checksum truncation or silent wrap-around",
+      "class": "forgery",
+      "tests": [
+        "B05",
+        "B08",
+        "A09"
+      ],
+      "tests_passed": 3,
+      "ai": [],
+      "ai_reports_missing": [],
+      "status": "covered"
+    },
+    {
+      "id": "ATK-03",
+      "title": "Band or acceptance window not enforced by the verifier",
+      "class": "forgery",
+      "tests": [
+        "B06",
+        "B14",
+        "B15"
+      ],
+      "tests_passed": 3,
+      "ai": [],
+      "ai_reports_missing": [],
+      "status": "covered"
+    },
+    {
+      "id": "ATK-04",
+      "title": "Chain pre-image inversion (one-wayness of F)",
+      "class": "forgery",
+      "tests": [
+        "D12",
+        "E01",
+        "E02"
+      ],
+      "tests_passed": 3,
+      "ai": [],
+      "ai_reports_missing": [],
+      "status": "covered"
+    },
+    {
+      "id": "ATK-05",
+      "title": "Key reuse across two signatures",
+      "class": "forgery",
+      "tests": [
+        "D13",
+        "G02",
+        "G12",
+        "C10",
+        "C08"
+      ],
+      "tests_passed": 5,
+      "ai": [],
+      "ai_reports_missing": [],
+      "status": "covered"
+    },
+    {
+      "id": "ATK-06",
+      "title": "Equivocation or double spend with one one-time key",
+      "class": "protocol",
+      "tests": [
+        "D14",
+        "G06",
+        "G08"
+      ],
+      "tests_passed": 3,
+      "ai": [],
+      "ai_reports_missing": [],
+      "status": "covered"
+    },
+    {
+      "id": "ATK-07",
+      "title": "Signature malleability through randomiser or counter",
+      "class": "malleability",
+      "tests": [
+        "D03",
+        "D04",
+        "D07",
+        "G04",
+        "G11"
+      ],
+      "tests_passed": 5,
+      "ai": [],
+      "ai_reports_missing": [],
+      "status": "covered"
+    },
+    {
+      "id": "ATK-08",
+      "title": "Cross-parameter or cross-hash confusion",
+      "class": "forgery",
+      "tests": [
+        "D08",
+        "H03",
+        "C07"
+      ],
+      "tests_passed": 3,
+      "ai": [],
+      "ai_reports_missing": [],
+      "status": "covered"
+    },
+    {
+      "id": "ATK-09",
+      "title": "Cross-address, multi-user and tweak confusion",
+      "class": "forgery",
+      "tests": [
+        "D09",
+        "D15",
+        "E09",
+        "A08",
+        "C06"
+      ],
+      "tests_passed": 5,
+      "ai": [],
+      "ai_reports_missing": [],
+      "status": "covered"
+    },
+    {
+      "id": "ATK-10",
+      "title": "Multi-target attack over chains and keys",
+      "class": "generic",
+      "tests": [
+        "H02"
+      ],
+      "tests_passed": 1,
+      "ai": [],
+      "ai_reports_missing": [],
+      "status": "covered"
+    },
+    {
+      "id": "ATK-11",
+      "title": "Quantum generic attacks (Grover, collision finding)",
+      "class": "generic",
+      "tests": [
+        "H02"
+      ],
+      "tests_passed": 1,
+      "ai": [],
+      "ai_reports_missing": [],
+      "status": "covered"
+    },
+    {
+      "id": "ATK-12",
+      "title": "Collisions at truncated width",
+      "class": "generic",
+      "tests": [
+        "E08"
+      ],
+      "tests_passed": 1,
+      "ai": [],
+      "ai_reports_missing": [],
+      "status": "covered"
+    },
+    {
+      "id": "ATK-13",
+      "title": "Statistical weakness of the hash components",
+      "class": "statistical",
+      "tests": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07",
+        "E10",
+        "E11",
+        "E12"
+      ],
+      "tests_passed": 10,
+      "ai": [
+        "distinguish"
+      ],
+      "ai_reports_missing": [],
+      "status": "covered"
+    },
+    {
+      "id": "ATK-14",
+      "title": "Fault in the checksum computation",
+      "class": "fault",
+      "tests": [
+        "F01",
+        "F02",
+        "F04"
+      ],
+      "tests_passed": 3,
+      "ai": [],
+      "ai_reports_missing": [],
+      "status": "covered"
+    },
+    {
+      "id": "ATK-15",
+      "title": "Fault in chain step counts or skipped hash steps",
+      "class": "fault",
+      "tests": [
+        "F03"
+      ],
+      "tests_passed": 1,
+      "ai": [],
+      "ai_reports_missing": [],
+      "status": "covered"
+    },
+    {
+      "id": "ATK-16",
+      "title": "Multi-fault adversary",
+      "class": "fault",
+      "tests": [
+        "F05"
+      ],
+      "tests_passed": 1,
+      "ai": [],
+      "ai_reports_missing": [],
+      "status": "covered"
+    },
+    {
+      "id": "ATK-17",
+      "title": "Differential or correlation power analysis of seed and PRF",
+      "class": "side-channel",
+      "tests": [
+        "F06",
+        "G12"
+      ],
+      "tests_passed": 2,
+      "ai": [
+        "sca",
+        "profiled"
+      ],
+      "ai_reports_missing": [],
+      "status": "covered"
+    },
+    {
+      "id": "ATK-18",
+      "title": "Profiled and deep-learning side-channel attacks",
+      "class": "side-channel",
+      "tests": [
+        "F06"
+      ],
+      "tests_passed": 1,
+      "ai": [
+        "profiled"
+      ],
+      "ai_reports_missing": [],
+      "status": "covered"
+    },
+    {
+      "id": "ATK-19",
+      "title": "Timing side channels",
+      "class": "side-channel",
+      "tests": [
+        "A10",
+        "F07",
+        "F08",
+        "F09"
+      ],
+      "tests_passed": 4,
+      "ai": [],
+      "ai_reports_missing": [],
+      "status": "covered"
+    },
+    {
+      "id": "ATK-20",
+      "title": "Cache attacks on table lookups",
+      "class": "side-channel",
+      "tests": [
+        "F09"
+      ],
+      "tests_passed": 1,
+      "ai": [],
+      "ai_reports_missing": [],
+      "status": "covered"
+    },
+    {
+      "id": "ATK-21",
+      "title": "Memory remanence and key leakage in memory",
+      "class": "implementation",
+      "tests": [
+        "A11",
+        "F10"
+      ],
+      "tests_passed": 2,
+      "ai": [],
+      "ai_reports_missing": [],
+      "status": "covered"
+    },
+    {
+      "id": "ATK-22",
+      "title": "Weak randomness for seeds and randomiser",
+      "class": "implementation",
+      "tests": [
+        "A12",
+        "C02",
+        "C05"
+      ],
+      "tests_passed": 3,
+      "ai": [],
+      "ai_reports_missing": [],
+      "status": "covered"
+    },
+    {
+      "id": "ATK-23",
+      "title": "Transaction replay on the same chain",
+      "class": "protocol",
+      "tests": [
+        "G02"
+      ],
+      "tests_passed": 1,
+      "ai": [],
+      "ai_reports_missing": [],
+      "status": "covered"
+    },
+    {
+      "id": "ATK-24",
+      "title": "Cross-chain replay",
+      "class": "protocol",
+      "tests": [
+        "G03"
+      ],
+      "tests_passed": 1,
+      "ai": [],
+      "ai_reports_missing": [],
+      "status": "covered"
+    },
+    {
+      "id": "ATK-25",
+      "title": "Transaction tampering and malleability",
+      "class": "protocol",
+      "tests": [
+        "G04",
+        "G11",
+        "D01",
+        "D02"
+      ],
+      "tests_passed": 4,
+      "ai": [],
+      "ai_reports_missing": [],
+      "status": "covered"
+    },
+    {
+      "id": "ATK-26",
+      "title": "Key substitution and rogue keys",
+      "class": "protocol",
+      "tests": [
+        "G05",
+        "D06"
+      ],
+      "tests_passed": 2,
+      "ai": [],
+      "ai_reports_missing": [],
+      "status": "covered"
+    },
+    {
+      "id": "ATK-27",
+      "title": "Byzantine proposer and invalid block",
+      "class": "protocol",
+      "tests": [
+        "G07",
+        "G09",
+        "G08"
+      ],
+      "tests_passed": 3,
+      "ai": [],
+      "ai_reports_missing": [],
+      "status": "covered"
+    },
+    {
+      "id": "ATK-28",
+      "title": "Merkle root second-preimage and odd-node duplication",
+      "class": "protocol",
+      "tests": [
+        "G10",
+        "C09"
+      ],
+      "tests_passed": 2,
+      "ai": [],
+      "ai_reports_missing": [],
+      "status": "covered"
+    },
+    {
+      "id": "ATK-29",
+      "title": "Denial of service through expensive verification",
+      "class": "availability",
+      "tests": [
+        "G14",
+        "D05"
+      ],
+      "tests_passed": 2,
+      "ai": [],
+      "ai_reports_missing": [],
+      "status": "covered"
+    },
+    {
+      "id": "ATK-30",
+      "title": "Verification cost jitter and gas griefing",
+      "class": "availability",
+      "tests": [
+        "B12",
+        "B11",
+        "C12",
+        "F07",
+        "G14",
+        "H05",
+        "H01"
+      ],
+      "tests_passed": 7,
+      "ai": [],
+      "ai_reports_missing": [],
+      "status": "covered"
+    },
+    {
+      "id": "ATK-31",
+      "title": "Malformed input and parser bugs",
+      "class": "implementation",
+      "tests": [
+        "C03",
+        "C04",
+        "D05",
+        "G11",
+        "D01"
+      ],
+      "tests_passed": 5,
+      "ai": [],
+      "ai_reports_missing": [],
+      "status": "covered"
+    },
+    {
+      "id": "ATK-32",
+      "title": "Machine-learning distinguishers on the hash",
+      "class": "statistical",
+      "tests": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07"
+      ],
+      "tests_passed": 7,
+      "ai": [
+        "distinguish"
+      ],
+      "ai_reports_missing": [],
+      "status": "covered"
+    },
+    {
+      "id": "ATK-33",
+      "title": "State loss and index reuse in stateful mode",
+      "class": "implementation",
+      "tests": [
+        "C10",
+        "C08"
+      ],
+      "tests_passed": 2,
+      "ai": [],
+      "ai_reports_missing": [],
+      "status": "covered"
+    },
+    {
+      "id": "ATK-34",
+      "title": "Seed tree exhaustion or reuse",
+      "class": "implementation",
+      "tests": [
+        "G12",
+        "F06"
+      ],
+      "tests_passed": 2,
+      "ai": [],
+      "ai_reports_missing": [],
+      "status": "covered"
+    },
+    {
+      "id": "ATK-35",
+      "title": "Compiler, undefined behaviour and portability bugs",
+      "class": "implementation",
+      "tests": [
+        "A01",
+        "A02",
+        "A03",
+        "A04",
+        "A05",
+        "A06",
+        "A07"
+      ],
+      "tests_passed": 7,
+      "ai": [],
+      "ai_reports_missing": [],
+      "status": "covered"
+    },
+    {
+      "id": "ATK-36",
+      "title": "Invasive and microarchitectural attacks (laser, EM probing, Rowhammer, speculative execution)",
+      "class": "limit",
+      "tests": [],
+      "tests_passed": 0,
+      "ai": [],
+      "ai_reports_missing": [],
+      "status": "LIMIT (documented, not claimed)"
+    },
+    {
+      "id": "ATK-37",
+      "title": "Balance accounting errors (overflow, underflow, zero or self transfer, unknown sender)",
+      "class": "protocol",
+      "tests": [
+        "G01",
+        "G13",
+        "G08"
+      ],
+      "tests_passed": 3,
+      "ai": [],
+      "ai_reports_missing": [],
+      "status": "covered"
+    }
+  ],
+  "unmapped_tests": [
+    "B09",
+    "B10",
+    "B13",
+    "B16",
+    "B17",
+    "B18",
+    "C01",
+    "C11",
+    "G15",
+    "H04",
+    "H06",
+    "I01",
+    "I02",
+    "I03",
+    "I04"
+  ],
+  "unknown_test_ids": [],
+  "counts": {
+    "covered": 36,
+    "LIMIT": 1
+  },
+  "ai_reports_present": {
+    "sca": true,
+    "profiled": true,
+    "distinguish": true,
+    "rag": true
+  }
+}

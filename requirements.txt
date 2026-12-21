@@ -1,0 +1,8 @@
+# Portable analysis and classical profiling dependencies.
+numpy>=2.0
+scipy>=1.13
+scikit-learn>=1.5
+# Full neural replication additionally requires PyTorch (recorded: 2.15.0+cu132).
+# Install a platform-compatible wheel from https://pytorch.org/get-started/locally/
+# Optional dense retrieval: sentence-transformers (recorded target: 6.3.0).
+# Optional linting: ruff.

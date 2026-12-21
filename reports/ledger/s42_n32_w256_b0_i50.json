@@ -1,0 +1,21 @@
+{
+  "params": "ConstSum n=32 w=256 b=0 len=32 sha256",
+  "nodes": 32,
+  "wallets": 32,
+  "blocks": 20,
+  "txs": 640,
+  "seed": 42,
+  "invalid_percent": 50,
+  "invalid_offered": 640,
+  "invalid_admissions": 20480,
+  "bad_signature_rejections": 640,
+  "other_rejections": 0,
+  "valid_payload_bytes": 803840,
+  "seconds": 15.272591,
+  "tx_per_s_end_to_end": 41.905137,
+  "round_p50_ms": 762.709892,
+  "round_p95_ms": 767.867708,
+  "round_p99_ms": 770.561275,
+  "consistent": true,
+  "supply_conserved": true
+}

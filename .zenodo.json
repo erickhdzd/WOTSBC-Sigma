@@ -1,0 +1,26 @@
+{
+  "title": "WOTS+BC Sigma: Resource-Aware Hash-Based Transaction Authentication for Blockchain",
+  "upload_type": "software",
+  "description": "Scientific reproducibility artifact for WOTS+BC Sigma. Includes C++ cryptographic implementations, mathematical validation tools, performance benchmarks, blockchain ledger simulations, synthetic side-channel profiling, deep learning experiments, statistical analyses, frozen protocols, raw results and SHA-256 integrity manifests. This software is a research prototype and is not intended for production cryptographic deployment.",
+  "creators": [
+    {
+      "name": "Hernández Díaz, Erick Armando",
+      "orcid": "0000-0001-5651-6290",
+      "affiliation": "Instituto Politécnico Nacional, Centro de Innovación y Desarrollo Tecnológico en Cómputo (CIDETEC)"
+    }
+  ],
+  "access_right": "open",
+  "license": "mit",
+  "version": "1.0.0",
+  "language": "eng",
+  "keywords": [
+    "Blockchain security",
+    "Post-quantum cryptography",
+    "Hash-based signatures",
+    "Winternitz one-time signatures",
+    "Deep learning",
+    "Side-channel analysis",
+    "Reproducible research",
+    "Transaction authentication"
+  ]
+}

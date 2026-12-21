@@ -1,0 +1,462 @@
+{
+  "kb_entries": 37,
+  "queries": 37,
+  "dense_encoder": null,
+  "chance_recall@1": 0.02702702702702703,
+  "chance_recall@3": 0.08108108108108109,
+  "systems": {
+    "bm25": {
+      "all": {
+        "n": 37,
+        "recall@1": 0.7027027027027027,
+        "recall@3": 0.8108108108108109,
+        "recall@5": 0.8378378378378378,
+        "mrr": 0.7693635990509845
+      },
+      "en": {
+        "n": 27,
+        "recall@1": 0.9259259259259259,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 0.9629629629629629
+      },
+      "es": {
+        "n": 10,
+        "recall@1": 0.1,
+        "recall@3": 0.3,
+        "recall@5": 0.4,
+        "mrr": 0.24664531648864255
+      }
+    },
+    "ngram": {
+      "all": {
+        "n": 37,
+        "recall@1": 0.7837837837837838,
+        "recall@3": 0.918918918918919,
+        "recall@5": 0.918918918918919,
+        "mrr": 0.8615186615186615
+      },
+      "en": {
+        "n": 27,
+        "recall@1": 0.9259259259259259,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 0.9629629629629629
+      },
+      "es": {
+        "n": 10,
+        "recall@1": 0.4,
+        "recall@3": 0.7,
+        "recall@5": 0.7,
+        "mrr": 0.5876190476190477
+      }
+    },
+    "hybrid": {
+      "all": {
+        "n": 37,
+        "recall@1": 0.7297297297297297,
+        "recall@3": 0.8108108108108109,
+        "recall@5": 0.8648648648648649,
+        "mrr": 0.798948948948949
+      },
+      "en": {
+        "n": 27,
+        "recall@1": 0.9629629629629629,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 0.9814814814814815
+      },
+      "es": {
+        "n": 10,
+        "recall@1": 0.1,
+        "recall@3": 0.3,
+        "recall@5": 0.5,
+        "mrr": 0.3061111111111111
+      }
+    },
+    "bm25+glossary": {
+      "all": {
+        "n": 37,
+        "recall@1": 0.8918918918918919,
+        "recall@3": 0.972972972972973,
+        "recall@5": 0.972972972972973,
+        "mrr": 0.930930930930931
+      },
+      "en": {
+        "n": 27,
+        "recall@1": 0.9259259259259259,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 0.9629629629629629
+      },
+      "es": {
+        "n": 10,
+        "recall@1": 0.8,
+        "recall@3": 0.9,
+        "recall@5": 0.9,
+        "mrr": 0.8444444444444443
+      }
+    },
+    "ngram+glossary": {
+      "all": {
+        "n": 37,
+        "recall@1": 0.8648648648648649,
+        "recall@3": 0.972972972972973,
+        "recall@5": 1.0,
+        "mrr": 0.9243243243243244
+      },
+      "en": {
+        "n": 27,
+        "recall@1": 0.9259259259259259,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 0.9629629629629629
+      },
+      "es": {
+        "n": 10,
+        "recall@1": 0.7,
+        "recall@3": 0.9,
+        "recall@5": 1.0,
+        "mrr": 0.82
+      }
+    },
+    "hybrid+glossary": {
+      "all": {
+        "n": 37,
+        "recall@1": 0.918918918918919,
+        "recall@3": 0.972972972972973,
+        "recall@5": 0.972972972972973,
+        "mrr": 0.9504504504504504
+      },
+      "en": {
+        "n": 27,
+        "recall@1": 0.9629629629629629,
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 0.9814814814814815
+      },
+      "es": {
+        "n": 10,
+        "recall@1": 0.8,
+        "recall@3": 0.9,
+        "recall@5": 0.9,
+        "mrr": 0.8666666666666668
+      }
+    }
+  },
+  "per_query_hybrid_glossary": [
+    {
+      "lang": "en",
+      "query": "can an attacker extend a signed digit vector to a larger message",
+      "gold": [
+        "ATK-01"
+      ],
+      "rank": 1
+    },
+    {
+      "lang": "en",
+      "query": "signature on one message gives signatures on every dominating message when no checksum exists",
+      "gold": [
+        "ATK-01"
+      ],
+      "rank": 1
+    },
+    {
+      "lang": "en",
+      "query": "verifier recomputes the checksum digits but ignores the admissible window",
+      "gold": [
+        "ATK-03"
+      ],
+      "rank": 1
+    },
+    {
+      "lang": "en",
+      "query": "fault makes the signer compute a smaller checksum",
+      "gold": [
+        "ATK-14"
+      ],
+      "rank": 1
+    },
+    {
+      "lang": "en",
+      "query": "glitch skips hash iterations so deeper chain elements are revealed",
+      "gold": [
+        "ATK-15"
+      ],
+      "rank": 1
+    },
+    {
+      "lang": "en",
+      "query": "two aligned faults defeat the redundant checksum computation",
+      "gold": [
+        "ATK-16"
+      ],
+      "rank": 2
+    },
+    {
+      "lang": "en",
+      "query": "what happens when one-time key signs two different messages",
+      "gold": [
+        "ATK-05"
+      ],
+      "rank": 1
+    },
+    {
+      "lang": "en",
+      "query": "wallet signs two transactions with the same nonce and key",
+      "gold": [
+        "ATK-06",
+        "ATK-05"
+      ],
+      "rank": 1
+    },
+    {
+      "lang": "en",
+      "query": "correlation power analysis of the seed expansion",
+      "gold": [
+        "ATK-17"
+      ],
+      "rank": 1
+    },
+    {
+      "lang": "en",
+      "query": "convolutional network learns the leakage of a clone device",
+      "gold": [
+        "ATK-18"
+      ],
+      "rank": 1
+    },
+    {
+      "lang": "en",
+      "query": "secret dependent branch leaks through execution time",
+      "gold": [
+        "ATK-19"
+      ],
+      "rank": 1
+    },
+    {
+      "lang": "en",
+      "query": "lookup table indexed by secret and cache state",
+      "gold": [
+        "ATK-20"
+      ],
+      "rank": 1
+    },
+    {
+      "lang": "en",
+      "query": "secret keys remain in freed memory after signing",
+      "gold": [
+        "ATK-21"
+      ],
+      "rank": 1
+    },
+    {
+      "lang": "en",
+      "query": "biased random number generator for key seeds",
+      "gold": [
+        "ATK-22"
+      ],
+      "rank": 1
+    },
+    {
+      "lang": "en",
+      "query": "rebroadcast a transaction on a forked network",
+      "gold": [
+        "ATK-24",
+        "ATK-23"
+      ],
+      "rank": 1
+    },
+    {
+      "lang": "en",
+      "query": "attacker changes the amount of a signed transfer",
+      "gold": [
+        "ATK-25"
+      ],
+      "rank": 1
+    },
+    {
+      "lang": "en",
+      "query": "adversary presents their own valid key to move the victim's funds",
+      "gold": [
+        "ATK-26"
+      ],
+      "rank": 1
+    },
+    {
+      "lang": "en",
+      "query": "malicious block proposer includes invalid transactions",
+      "gold": [
+        "ATK-27"
+      ],
+      "rank": 1
+    },
+    {
+      "lang": "en",
+      "query": "duplicate the last odd node so two transaction lists share a root",
+      "gold": [
+        "ATK-28"
+      ],
+      "rank": 1
+    },
+    {
+      "lang": "en",
+      "query": "flood the mempool with garbage signatures to exhaust validators",
+      "gold": [
+        "ATK-29"
+      ],
+      "rank": 1
+    },
+    {
+      "lang": "en",
+      "query": "verification cost varies by message which hurts gas estimation",
+      "gold": [
+        "ATK-30"
+      ],
+      "rank": 1
+    },
+    {
+      "lang": "en",
+      "query": "parser crashes on truncated signature bytes",
+      "gold": [
+        "ATK-31"
+      ],
+      "rank": 1
+    },
+    {
+      "lang": "en",
+      "query": "neural network tries to tell sha-256 output from random bits",
+      "gold": [
+        "ATK-32"
+      ],
+      "rank": 1
+    },
+    {
+      "lang": "en",
+      "query": "restoring a backup reuses a leaf index of the stateful tree",
+      "gold": [
+        "ATK-33"
+      ],
+      "rank": 1
+    },
+    {
+      "lang": "en",
+      "query": "Grover speedup against hash chains",
+      "gold": [
+        "ATK-11"
+      ],
+      "rank": 1
+    },
+    {
+      "lang": "en",
+      "query": "signature accepted under another parameter set or hash function",
+      "gold": [
+        "ATK-08"
+      ],
+      "rank": 1
+    },
+    {
+      "lang": "en",
+      "query": "laser fault injection and rowhammer",
+      "gold": [
+        "ATK-36"
+      ],
+      "rank": 1
+    },
+    {
+      "lang": "es",
+      "query": "un fallo en el c\u00e1lculo del checksum permite falsificar firmas",
+      "gold": [
+        "ATK-14"
+      ],
+      "rank": 1
+    },
+    {
+      "lang": "es",
+      "query": "reutilizaci\u00f3n de la clave de un solo uso en dos firmas",
+      "gold": [
+        "ATK-05"
+      ],
+      "rank": 1
+    },
+    {
+      "lang": "es",
+      "query": "doble gasto con dos transacciones del mismo nonce",
+      "gold": [
+        "ATK-06",
+        "ATK-05"
+      ],
+      "rank": 1
+    },
+    {
+      "lang": "es",
+      "query": "ataque de canal lateral con redes neuronales perfiladas",
+      "gold": [
+        "ATK-18",
+        "ATK-17"
+      ],
+      "rank": 1
+    },
+    {
+      "lang": "es",
+      "query": "reenv\u00edo de una transacci\u00f3n antigua",
+      "gold": [
+        "ATK-23",
+        "ATK-24"
+      ],
+      "rank": 1
+    },
+    {
+      "lang": "es",
+      "query": "denegaci\u00f3n de servicio por verificaci\u00f3n costosa",
+      "gold": [
+        "ATK-29",
+        "ATK-30"
+      ],
+      "rank": 1
+    },
+    {
+      "lang": "es",
+      "query": "restaurar una copia de respaldo y reutilizar el \u00edndice de la hoja",
+      "gold": [
+        "ATK-33"
+      ],
+      "rank": 1
+    },
+    {
+      "lang": "es",
+      "query": "el atacante manipula el importe de una transacci\u00f3n firmada",
+      "gold": [
+        "ATK-25"
+      ],
+      "rank": 6
+    },
+    {
+      "lang": "es",
+      "query": "fuga de informaci\u00f3n por tiempo de ejecuci\u00f3n dependiente del secreto",
+      "gold": [
+        "ATK-19"
+      ],
+      "rank": 2
+    },
+    {
+      "lang": "es",
+      "query": "un proponente malicioso incluye transacciones inv\u00e1lidas en el bloque",
+      "gold": [
+        "ATK-27"
+      ],
+      "rank": 1
+    }
+  ],
+  "misses_at_3": [
+    {
+      "lang": "es",
+      "query": "el atacante manipula el importe de una transacci\u00f3n firmada",
+      "gold": [
+        "ATK-25"
+      ],
+      "rank": 6
+    }
+  ],
+  "note": "self-authored 37-query benchmark over the project's own KB (queries are paraphrases, not copied sentences); it tests retrieval wiring and the Spanish glossary, not general RAG quality. Answers are templates built only from KB text and measured test status."
+}

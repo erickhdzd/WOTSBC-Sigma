@@ -1,0 +1,11 @@
+{
+  "ai_cells": 72,
+  "ranks": 144000,
+  "ledger_runs": 540,
+  "txs": 1728000,
+  "blocks": 54000,
+  "invalid_offered": 767880,
+  "invalid_admissions": 13309920,
+  "verify_calls": 16223940,
+  "verify_chain_steps": 38412663375
+}

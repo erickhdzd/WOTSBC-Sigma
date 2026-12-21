@@ -1,0 +1,43 @@
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# IDE configuration
+.idea/
+.vscode/
+
+# C++ build artifacts
+build/
+cmake-build-*/
+dist/
+*.o
+*.obj
+*.exe
+*.so
+*.dll
+*.dylib
+
+# Local experimental executions
+/reports/campaign_reproduction/
+/reports/campaign_smoke*/
+/reports/final_controls_smoke*/
+/reports/leakage_controls_smoke*/
+/checkpoints/
+*.pt
+*.pth
+
+# Local credentials and temporary files
+.env
+.env.*
+*.pem
+*.key
+*recovery-codes*
+*.tmp
+~$*
+.DS_Store
+Thumbs.db

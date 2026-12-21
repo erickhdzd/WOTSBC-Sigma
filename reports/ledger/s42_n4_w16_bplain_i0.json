@@ -1,0 +1,21 @@
+{
+  "params": "WOTS+ n=32 w=16 b=3 len=67 sha256",
+  "nodes": 4,
+  "wallets": 32,
+  "blocks": 20,
+  "txs": 640,
+  "seed": 42,
+  "invalid_percent": 0,
+  "invalid_offered": 0,
+  "invalid_admissions": 0,
+  "bad_signature_rejections": 0,
+  "other_rejections": 0,
+  "valid_payload_bytes": 1518080,
+  "seconds": 0.462739,
+  "tx_per_s_end_to_end": 1383.070075,
+  "round_p50_ms": 22.634142,
+  "round_p95_ms": 22.906409,
+  "round_p99_ms": 32.016984,
+  "consistent": true,
+  "supply_conserved": true
+}

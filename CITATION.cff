@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "WOTS+BC Sigma"
+type: software
+authors:
+  - given-names: Erick Armando
+    family-names: Hernández Díaz
+    orcid: "https://orcid.org/0000-0001-5651-6290"
+    affiliation: "Instituto Politécnico Nacional, Centro de Innovación y Desarrollo Tecnológico en Cómputo (CIDETEC)"
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/erickhdzd/WOTSBC-Sigma"
+keywords:
+  - blockchain
+  - post-quantum cryptography
+  - hash-based signatures
+  - Winternitz signatures
+  - deep learning
+  - side-channel analysis
+  - reproducible research

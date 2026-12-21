@@ -1,0 +1,21 @@
+{
+  "params": "DSAW-Sigma n=32 w=256 b=1 len=33 sha256",
+  "nodes": 32,
+  "wallets": 32,
+  "blocks": 20,
+  "txs": 640,
+  "seed": 46,
+  "invalid_percent": 25,
+  "invalid_offered": 213,
+  "invalid_admissions": 6816,
+  "bad_signature_rejections": 213,
+  "other_rejections": 0,
+  "valid_payload_bytes": 824320,
+  "seconds": 15.150084,
+  "tx_per_s_end_to_end": 42.243991,
+  "round_p50_ms": 757.44794,
+  "round_p95_ms": 760.466035,
+  "round_p99_ms": 764.243879,
+  "consistent": true,
+  "supply_conserved": true
+}

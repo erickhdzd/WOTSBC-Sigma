@@ -1,0 +1,10 @@
+{"reps": 100, "rows": [
+  {"params": "WOTS+ n=32 w=16 b=3 len=67 sha256", "w": 16, "b": 3, "hash": "sha256", "sig_bytes": 2176, "keygen_ms": 0.2622, "sign_ms": 0.1467, "verify_ms": 0.1303, "verify_p95_ms": 0.1772, "verify_p99_ms": 0.1913, "ok": true},
+  {"params": "DSAW-Sigma n=32 w=16 b=2 len=66 sha256", "w": 16, "b": 2, "hash": "sha256", "sig_bytes": 2148, "keygen_ms": 0.2587, "sign_ms": 0.1420, "verify_ms": 0.1321, "verify_p95_ms": 0.1657, "verify_p99_ms": 0.2013, "ok": true},
+  {"params": "DSAW-Sigma n=32 w=16 b=1 len=65 sha256", "w": 16, "b": 1, "hash": "sha256", "sig_bytes": 2116, "keygen_ms": 0.2549, "sign_ms": 0.1402, "verify_ms": 0.1251, "verify_p95_ms": 0.1797, "verify_p99_ms": 0.2256, "ok": true},
+  {"params": "ConstSum n=32 w=16 b=0 len=64 sha256", "w": 16, "b": 0, "hash": "sha256", "sig_bytes": 2084, "keygen_ms": 0.3153, "sign_ms": 0.1646, "verify_ms": 0.1232, "verify_p95_ms": 0.1768, "verify_p99_ms": 0.1915, "ok": true},
+  {"params": "WOTS+ n=32 w=256 b=2 len=34 sha256", "w": 256, "b": 2, "hash": "sha256", "sig_bytes": 1120, "keygen_ms": 2.1196, "sign_ms": 1.0574, "verify_ms": 1.1192, "verify_p95_ms": 1.3442, "verify_p99_ms": 1.4578, "ok": true},
+  {"params": "DSAW-Sigma n=32 w=256 b=1 len=33 sha256", "w": 256, "b": 1, "hash": "sha256", "sig_bytes": 1092, "keygen_ms": 2.0618, "sign_ms": 1.0364, "verify_ms": 1.0367, "verify_p95_ms": 1.2579, "verify_p99_ms": 1.9102, "ok": true},
+  {"params": "ConstSum n=32 w=256 b=0 len=32 sha256", "w": 256, "b": 0, "hash": "sha256", "sig_bytes": 1060, "keygen_ms": 2.0323, "sign_ms": 1.2453, "verify_ms": 0.9997, "verify_p95_ms": 1.1142, "verify_p99_ms": 1.2128, "ok": true},
+  {"params": "DSAW-Sigma n=32 w=16 b=1 len=65 shake256", "w": 16, "b": 1, "hash": "shake256", "sig_bytes": 2116, "keygen_ms": 1.9227, "sign_ms": 1.0163, "verify_ms": 0.9044, "verify_p95_ms": 1.0819, "verify_p99_ms": 1.1444, "ok": true}
+]}

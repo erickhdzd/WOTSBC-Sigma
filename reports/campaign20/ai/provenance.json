@@ -1,0 +1,20 @@
+{
+  "sources": {
+    "ai/dsaw_ai.py": "897d0cf64e1996bf8af74575d6a0c65edd29779a9e4337bd6fa61918a85bcc27",
+    "ai/confirmatory.py": "81d10f5808bc55c1486b84e0b123113d256fd558dcb1da0e9bf620e9ece4414c",
+    "tools/run_campaign.py": "ca3cb708b9ce5ff6c77b267d7cb1173eb39a06fd430d57d4604669e136a42deb",
+    "tools/analyze_campaign.py": "c8c3ccc5e0e26baee42dc27ed8feb79ee53369b737df3ce93f35ee1f5bcacaa3",
+    "src/dsaw_cli.cpp": "bae2655ca38200681287fad5a3f8cb5b34fc682a488a399d4b0c4613664b48a9",
+    "include/dsaw.hpp": "924a646c09e6d6453a18c5fb01e72ec7363f5461dadd4ad8e599e4ac36f3ea6b",
+    "CAMPAIGN_PROTOCOL.md": "1186029567fdeee9fda0b27244fe864b0bd2dfc982c547a26ad7e2400fab49a1"
+  },
+  "python": "3.15.2 (main, Nov 24 2026, 17:00:04) [Clang 23.1.3 ]",
+  "platform": "Linux-7.3.6+deb14-amd64-x86_64-with-glibc2.43",
+  "quick": false,
+  "versions": [
+    "2.5.5",
+    "1.18.1",
+    "2.15.0+cu132"
+  ],
+  "device": "NVIDIA GeForce RTX 4060 Ti"
+}

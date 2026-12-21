@@ -1,0 +1,46 @@
+{
+  "positive_control_gap": 0.0054931640625,
+  "positive_control_pass": true,
+  "contrasts": [
+    {
+      "contrast": "mlp_ce_minus_bce",
+      "mean": -2.0602344647827477,
+      "positive": 0,
+      "negative": 20,
+      "p": 1.9073486328125e-06,
+      "holm": 9.5367431640625e-06
+    },
+    {
+      "contrast": "cnn_ce_minus_bce",
+      "mean": -2.0304655351511367,
+      "positive": 0,
+      "negative": 20,
+      "p": 1.9073486328125e-06,
+      "holm": 9.5367431640625e-06
+    },
+    {
+      "contrast": "transformer_ce_minus_bce",
+      "mean": -2.1682313254212717,
+      "positive": 0,
+      "negative": 20,
+      "p": 1.9073486328125e-06,
+      "holm": 9.5367431640625e-06
+    },
+    {
+      "contrast": "b0_minus_b3",
+      "mean": -0.15354262715679637,
+      "positive": 0,
+      "negative": 20,
+      "p": 1.9073486328125e-06,
+      "holm": 9.5367431640625e-06
+    },
+    {
+      "contrast": "b1_minus_b3",
+      "mean": -0.09720921412714043,
+      "positive": 3,
+      "negative": 17,
+      "p": 0.0025768280029296875,
+      "holm": 0.0025768280029296875
+    }
+  ]
+}

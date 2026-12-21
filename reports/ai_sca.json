@@ -1,0 +1,1828 @@
+{
+  "what": "sequential byte-wise first-order CPA on the real SHA-256 PRF block, Hamming-weight leakage + Gaussian noise (SIMULATION; greedy attacker = lower bound)",
+  "layout": "ADRS(22) || secret(32) at byte 22 || padding; models: word = HW of the 32-bit register, byte = HW per byte (8-bit / probing)",
+  "grid": [
+    {
+      "model": "word",
+      "sigma": 0.0,
+      "traces": 9,
+      "runs": 30,
+      "full_key_success": 0.0,
+      "ci95": [
+        0.0,
+        0.113517091390478
+      ],
+      "byte_accuracy": 0.008333333333333333,
+      "residual_bits_mean": 138.1092229232427
+    },
+    {
+      "model": "word",
+      "sigma": 0.0,
+      "traces": 18,
+      "runs": 30,
+      "full_key_success": 0.0,
+      "ci95": [
+        0.0,
+        0.113517091390478
+      ],
+      "byte_accuracy": 0.009375,
+      "residual_bits_mean": 86.05694094644552
+    },
+    {
+      "model": "word",
+      "sigma": 0.0,
+      "traces": 36,
+      "runs": 30,
+      "full_key_success": 0.0,
+      "ci95": [
+        0.0,
+        0.113517091390478
+      ],
+      "byte_accuracy": 0.051041666666666666,
+      "residual_bits_mean": 40.04718864703077
+    },
+    {
+      "model": "word",
+      "sigma": 0.0,
+      "traces": 65,
+      "runs": 30,
+      "full_key_success": 0.0,
+      "ci95": [
+        0.0,
+        0.113517091390478
+      ],
+      "byte_accuracy": 0.12291666666666666,
+      "residual_bits_mean": 11.801819170571035
+    },
+    {
+      "model": "word",
+      "sigma": 0.0,
+      "traces": 130,
+      "runs": 30,
+      "full_key_success": 0.43333333333333335,
+      "ci95": [
+        0.2737723743061511,
+        0.6080299045459127
+      ],
+      "byte_accuracy": 0.6739583333333333,
+      "residual_bits_mean": 1.0251629167387823
+    },
+    {
+      "model": "word",
+      "sigma": 0.0,
+      "traces": 260,
+      "runs": 30,
+      "full_key_success": 1.0,
+      "ci95": [
+        0.8864829086095221,
+        1.0
+      ],
+      "byte_accuracy": 1.0,
+      "residual_bits_mean": 0.0
+    },
+    {
+      "model": "word",
+      "sigma": 0.0,
+      "traces": 500,
+      "runs": 12,
+      "full_key_success": 1.0,
+      "ci95": [
+        0.7574992425007574,
+        1.0
+      ],
+      "byte_accuracy": 1.0,
+      "residual_bits_mean": 0.0
+    },
+    {
+      "model": "word",
+      "sigma": 0.0,
+      "traces": 1000,
+      "runs": 12,
+      "full_key_success": 1.0,
+      "ci95": [
+        0.7574992425007574,
+        1.0
+      ],
+      "byte_accuracy": 1.0,
+      "residual_bits_mean": 0.0
+    },
+    {
+      "model": "word",
+      "sigma": 0.5,
+      "traces": 9,
+      "runs": 30,
+      "full_key_success": 0.0,
+      "ci95": [
+        0.0,
+        0.113517091390478
+      ],
+      "byte_accuracy": 0.00625,
+      "residual_bits_mean": 134.2582488518584
+    },
+    {
+      "model": "word",
+      "sigma": 0.5,
+      "traces": 18,
+      "runs": 30,
+      "full_key_success": 0.0,
+      "ci95": [
+        0.0,
+        0.113517091390478
+      ],
+      "byte_accuracy": 0.013541666666666667,
+      "residual_bits_mean": 90.49255091053445
+    },
+    {
+      "model": "word",
+      "sigma": 0.5,
+      "traces": 36,
+      "runs": 30,
+      "full_key_success": 0.0,
+      "ci95": [
+        0.0,
+        0.113517091390478
+      ],
+      "byte_accuracy": 0.042708333333333334,
+      "residual_bits_mean": 43.289288764237796
+    },
+    {
+      "model": "word",
+      "sigma": 0.5,
+      "traces": 65,
+      "runs": 30,
+      "full_key_success": 0.0,
+      "ci95": [
+        0.0,
+        0.113517091390478
+      ],
+      "byte_accuracy": 0.11979166666666667,
+      "residual_bits_mean": 13.554310787794384
+    },
+    {
+      "model": "word",
+      "sigma": 0.5,
+      "traces": 130,
+      "runs": 30,
+      "full_key_success": 0.4,
+      "ci95": [
+        0.24590394326083403,
+        0.5767994750172616
+      ],
+      "byte_accuracy": 0.6447916666666667,
+      "residual_bits_mean": 1.0830617698776557
+    },
+    {
+      "model": "word",
+      "sigma": 0.5,
+      "traces": 260,
+      "runs": 30,
+      "full_key_success": 0.9666666666666667,
+      "ci95": [
+        0.8332924860304112,
+        0.9940915620051425
+      ],
+      "byte_accuracy": 0.9895833333333334,
+      "residual_bits_mean": 0.03333333333333333
+    },
+    {
+      "model": "word",
+      "sigma": 0.5,
+      "traces": 500,
+      "runs": 12,
+      "full_key_success": 1.0,
+      "ci95": [
+        0.7574992425007574,
+        1.0
+      ],
+      "byte_accuracy": 1.0,
+      "residual_bits_mean": 0.0
+    },
+    {
+      "model": "word",
+      "sigma": 0.5,
+      "traces": 1000,
+      "runs": 12,
+      "full_key_success": 1.0,
+      "ci95": [
+        0.7574992425007574,
+        1.0
+      ],
+      "byte_accuracy": 1.0,
+      "residual_bits_mean": 0.0
+    },
+    {
+      "model": "word",
+      "sigma": 1.0,
+      "traces": 9,
+      "runs": 30,
+      "full_key_success": 0.0,
+      "ci95": [
+        0.0,
+        0.113517091390478
+      ],
+      "byte_accuracy": 0.00625,
+      "residual_bits_mean": 141.3498648740635
+    },
+    {
+      "model": "word",
+      "sigma": 1.0,
+      "traces": 18,
+      "runs": 30,
+      "full_key_success": 0.0,
+      "ci95": [
+        0.0,
+        0.113517091390478
+      ],
+      "byte_accuracy": 0.014583333333333334,
+      "residual_bits_mean": 94.99077059349682
+    },
+    {
+      "model": "word",
+      "sigma": 1.0,
+      "traces": 36,
+      "runs": 30,
+      "full_key_success": 0.0,
+      "ci95": [
+        0.0,
+        0.113517091390478
+      ],
+      "byte_accuracy": 0.041666666666666664,
+      "residual_bits_mean": 47.30687241707472
+    },
+    {
+      "model": "word",
+      "sigma": 1.0,
+      "traces": 65,
+      "runs": 30,
+      "full_key_success": 0.0,
+      "ci95": [
+        0.0,
+        0.113517091390478
+      ],
+      "byte_accuracy": 0.08541666666666667,
+      "residual_bits_mean": 17.400582948683443
+    },
+    {
+      "model": "word",
+      "sigma": 1.0,
+      "traces": 130,
+      "runs": 30,
+      "full_key_success": 0.2,
+      "ci95": [
+        0.09504978102401235,
+        0.37306047381027446
+      ],
+      "byte_accuracy": 0.5520833333333334,
+      "residual_bits_mean": 1.877237664212818
+    },
+    {
+      "model": "word",
+      "sigma": 1.0,
+      "traces": 260,
+      "runs": 30,
+      "full_key_success": 1.0,
+      "ci95": [
+        0.8864829086095221,
+        1.0
+      ],
+      "byte_accuracy": 1.0,
+      "residual_bits_mean": 0.0
+    },
+    {
+      "model": "word",
+      "sigma": 1.0,
+      "traces": 500,
+      "runs": 12,
+      "full_key_success": 1.0,
+      "ci95": [
+        0.7574992425007574,
+        1.0
+      ],
+      "byte_accuracy": 1.0,
+      "residual_bits_mean": 0.0
+    },
+    {
+      "model": "word",
+      "sigma": 1.0,
+      "traces": 1000,
+      "runs": 12,
+      "full_key_success": 1.0,
+      "ci95": [
+        0.7574992425007574,
+        1.0
+      ],
+      "byte_accuracy": 1.0,
+      "residual_bits_mean": 0.0
+    },
+    {
+      "model": "word",
+      "sigma": 2.0,
+      "traces": 9,
+      "runs": 30,
+      "full_key_success": 0.0,
+      "ci95": [
+        0.0,
+        0.113517091390478
+      ],
+      "byte_accuracy": 0.0010416666666666667,
+      "residual_bits_mean": 150.66480013231734
+    },
+    {
+      "model": "word",
+      "sigma": 2.0,
+      "traces": 18,
+      "runs": 30,
+      "full_key_success": 0.0,
+      "ci95": [
+        0.0,
+        0.113517091390478
+      ],
+      "byte_accuracy": 0.009375,
+      "residual_bits_mean": 114.18775895038347
+    },
+    {
+      "model": "word",
+      "sigma": 2.0,
+      "traces": 36,
+      "runs": 30,
+      "full_key_success": 0.0,
+      "ci95": [
+        0.0,
+        0.113517091390478
+      ],
+      "byte_accuracy": 0.015625,
+      "residual_bits_mean": 69.76523194526412
+    },
+    {
+      "model": "word",
+      "sigma": 2.0,
+      "traces": 65,
+      "runs": 30,
+      "full_key_success": 0.0,
+      "ci95": [
+        0.0,
+        0.113517091390478
+      ],
+      "byte_accuracy": 0.05625,
+      "residual_bits_mean": 30.83678274493552
+    },
+    {
+      "model": "word",
+      "sigma": 2.0,
+      "traces": 130,
+      "runs": 30,
+      "full_key_success": 0.0,
+      "ci95": [
+        0.0,
+        0.113517091390478
+      ],
+      "byte_accuracy": 0.21979166666666666,
+      "residual_bits_mean": 6.419895171295511
+    },
+    {
+      "model": "word",
+      "sigma": 2.0,
+      "traces": 260,
+      "runs": 30,
+      "full_key_success": 0.5666666666666667,
+      "ci95": [
+        0.3919700954540873,
+        0.7262276256938489
+      ],
+      "byte_accuracy": 0.8677083333333333,
+      "residual_bits_mean": 0.5
+    },
+    {
+      "model": "word",
+      "sigma": 2.0,
+      "traces": 500,
+      "runs": 12,
+      "full_key_success": 1.0,
+      "ci95": [
+        0.7574992425007574,
+        1.0
+      ],
+      "byte_accuracy": 1.0,
+      "residual_bits_mean": 0.0
+    },
+    {
+      "model": "word",
+      "sigma": 2.0,
+      "traces": 1000,
+      "runs": 12,
+      "full_key_success": 1.0,
+      "ci95": [
+        0.7574992425007574,
+        1.0
+      ],
+      "byte_accuracy": 1.0,
+      "residual_bits_mean": 0.0
+    },
+    {
+      "model": "word",
+      "sigma": 4.0,
+      "traces": 9,
+      "runs": 30,
+      "full_key_success": 0.0,
+      "ci95": [
+        0.0,
+        0.113517091390478
+      ],
+      "byte_accuracy": 0.004166666666666667,
+      "residual_bits_mean": 170.68679015719064
+    },
+    {
+      "model": "word",
+      "sigma": 4.0,
+      "traces": 18,
+      "runs": 30,
+      "full_key_success": 0.0,
+      "ci95": [
+        0.0,
+        0.113517091390478
+      ],
+      "byte_accuracy": 0.009375,
+      "residual_bits_mean": 150.66489200149957
+    },
+    {
+      "model": "word",
+      "sigma": 4.0,
+      "traces": 36,
+      "runs": 30,
+      "full_key_success": 0.0,
+      "ci95": [
+        0.0,
+        0.113517091390478
+      ],
+      "byte_accuracy": 0.011458333333333333,
+      "residual_bits_mean": 113.2956636262278
+    },
+    {
+      "model": "word",
+      "sigma": 4.0,
+      "traces": 65,
+      "runs": 30,
+      "full_key_success": 0.0,
+      "ci95": [
+        0.0,
+        0.113517091390478
+      ],
+      "byte_accuracy": 0.021875,
+      "residual_bits_mean": 76.92021988884441
+    },
+    {
+      "model": "word",
+      "sigma": 4.0,
+      "traces": 130,
+      "runs": 30,
+      "full_key_success": 0.0,
+      "ci95": [
+        0.0,
+        0.113517091390478
+      ],
+      "byte_accuracy": 0.04895833333333333,
+      "residual_bits_mean": 34.925021986392885
+    },
+    {
+      "model": "word",
+      "sigma": 4.0,
+      "traces": 260,
+      "runs": 30,
+      "full_key_success": 0.0,
+      "ci95": [
+        0.0,
+        0.113517091390478
+      ],
+      "byte_accuracy": 0.20416666666666666,
+      "residual_bits_mean": 6.7887170655922455
+    },
+    {
+      "model": "word",
+      "sigma": 4.0,
+      "traces": 500,
+      "runs": 12,
+      "full_key_success": 0.3333333333333333,
+      "ci95": [
+        0.13811783989736134,
+        0.609382412602386
+      ],
+      "byte_accuracy": 0.7421875,
+      "residual_bits_mean": 1.1666666666666667
+    },
+    {
+      "model": "word",
+      "sigma": 4.0,
+      "traces": 1000,
+      "runs": 12,
+      "full_key_success": 0.9166666666666666,
+      "ci95": [
+        0.6461140782014047,
+        0.9851352905492264
+      ],
+      "byte_accuracy": 0.9895833333333334,
+      "residual_bits_mean": 0.08333333333333333
+    },
+    {
+      "model": "byte",
+      "sigma": 0.0,
+      "traces": 9,
+      "runs": 30,
+      "full_key_success": 0.5333333333333333,
+      "ci95": [
+        0.3614201328152505,
+        0.6976787277587178
+      ],
+      "byte_accuracy": 0.7875,
+      "residual_bits_mean": 0.6956934372174017
+    },
+    {
+      "model": "byte",
+      "sigma": 0.0,
+      "traces": 18,
+      "runs": 30,
+      "full_key_success": 1.0,
+      "ci95": [
+        0.8864829086095221,
+        1.0
+      ],
+      "byte_accuracy": 1.0,
+      "residual_bits_mean": 0.0
+    },
+    {
+      "model": "byte",
+      "sigma": 0.0,
+      "traces": 36,
+      "runs": 30,
+      "full_key_success": 1.0,
+      "ci95": [
+        0.8864829086095221,
+        1.0
+      ],
+      "byte_accuracy": 1.0,
+      "residual_bits_mean": 0.0
+    },
+    {
+      "model": "byte",
+      "sigma": 0.0,
+      "traces": 65,
+      "runs": 30,
+      "full_key_success": 1.0,
+      "ci95": [
+        0.8864829086095221,
+        1.0
+      ],
+      "byte_accuracy": 1.0,
+      "residual_bits_mean": 0.0
+    },
+    {
+      "model": "byte",
+      "sigma": 0.0,
+      "traces": 130,
+      "runs": 30,
+      "full_key_success": 1.0,
+      "ci95": [
+        0.8864829086095221,
+        1.0
+      ],
+      "byte_accuracy": 1.0,
+      "residual_bits_mean": 0.0
+    },
+    {
+      "model": "byte",
+      "sigma": 0.0,
+      "traces": 260,
+      "runs": 30,
+      "full_key_success": 1.0,
+      "ci95": [
+        0.8864829086095221,
+        1.0
+      ],
+      "byte_accuracy": 1.0,
+      "residual_bits_mean": 0.0
+    },
+    {
+      "model": "byte",
+      "sigma": 0.0,
+      "traces": 500,
+      "runs": 12,
+      "full_key_success": 1.0,
+      "ci95": [
+        0.7574992425007574,
+        1.0
+      ],
+      "byte_accuracy": 1.0,
+      "residual_bits_mean": 0.0
+    },
+    {
+      "model": "byte",
+      "sigma": 0.0,
+      "traces": 1000,
+      "runs": 12,
+      "full_key_success": 1.0,
+      "ci95": [
+        0.7574992425007574,
+        1.0
+      ],
+      "byte_accuracy": 1.0,
+      "residual_bits_mean": 0.0
+    },
+    {
+      "model": "byte",
+      "sigma": 0.5,
+      "traces": 9,
+      "runs": 30,
+      "full_key_success": 0.0,
+      "ci95": [
+        0.0,
+        0.113517091390478
+      ],
+      "byte_accuracy": 0.18229166666666666,
+      "residual_bits_mean": 8.204004407101554
+    },
+    {
+      "model": "byte",
+      "sigma": 0.5,
+      "traces": 18,
+      "runs": 30,
+      "full_key_success": 0.6333333333333333,
+      "ci95": [
+        0.45513246433604937,
+        0.7812629779598231
+      ],
+      "byte_accuracy": 0.8416666666666667,
+      "residual_bits_mean": 0.4
+    },
+    {
+      "model": "byte",
+      "sigma": 0.5,
+      "traces": 36,
+      "runs": 30,
+      "full_key_success": 1.0,
+      "ci95": [
+        0.8864829086095221,
+        1.0
+      ],
+      "byte_accuracy": 1.0,
+      "residual_bits_mean": 0.0
+    },
+    {
+      "model": "byte",
+      "sigma": 0.5,
+      "traces": 65,
+      "runs": 30,
+      "full_key_success": 1.0,
+      "ci95": [
+        0.8864829086095221,
+        1.0
+      ],
+      "byte_accuracy": 1.0,
+      "residual_bits_mean": 0.0
+    },
+    {
+      "model": "byte",
+      "sigma": 0.5,
+      "traces": 130,
+      "runs": 30,
+      "full_key_success": 1.0,
+      "ci95": [
+        0.8864829086095221,
+        1.0
+      ],
+      "byte_accuracy": 1.0,
+      "residual_bits_mean": 0.0
+    },
+    {
+      "model": "byte",
+      "sigma": 0.5,
+      "traces": 260,
+      "runs": 30,
+      "full_key_success": 1.0,
+      "ci95": [
+        0.8864829086095221,
+        1.0
+      ],
+      "byte_accuracy": 1.0,
+      "residual_bits_mean": 0.0
+    },
+    {
+      "model": "byte",
+      "sigma": 0.5,
+      "traces": 500,
+      "runs": 12,
+      "full_key_success": 1.0,
+      "ci95": [
+        0.7574992425007574,
+        1.0
+      ],
+      "byte_accuracy": 1.0,
+      "residual_bits_mean": 0.0
+    },
+    {
+      "model": "byte",
+      "sigma": 0.5,
+      "traces": 1000,
+      "runs": 12,
+      "full_key_success": 1.0,
+      "ci95": [
+        0.7574992425007574,
+        1.0
+      ],
+      "byte_accuracy": 1.0,
+      "residual_bits_mean": 0.0
+    },
+    {
+      "model": "byte",
+      "sigma": 1.0,
+      "traces": 9,
+      "runs": 30,
+      "full_key_success": 0.0,
+      "ci95": [
+        0.0,
+        0.113517091390478
+      ],
+      "byte_accuracy": 0.03854166666666667,
+      "residual_bits_mean": 49.82638203555236
+    },
+    {
+      "model": "byte",
+      "sigma": 1.0,
+      "traces": 18,
+      "runs": 30,
+      "full_key_success": 0.0,
+      "ci95": [
+        0.0,
+        0.113517091390478
+      ],
+      "byte_accuracy": 0.13958333333333334,
+      "residual_bits_mean": 9.181249876433686
+    },
+    {
+      "model": "byte",
+      "sigma": 1.0,
+      "traces": 36,
+      "runs": 30,
+      "full_key_success": 0.7666666666666667,
+      "ci95": [
+        0.5907132766967574,
+        0.8820776078949878
+      ],
+      "byte_accuracy": 0.8875,
+      "residual_bits_mean": 0.26666666666666666
+    },
+    {
+      "model": "byte",
+      "sigma": 1.0,
+      "traces": 65,
+      "runs": 30,
+      "full_key_success": 1.0,
+      "ci95": [
+        0.8864829086095221,
+        1.0
+      ],
+      "byte_accuracy": 1.0,
+      "residual_bits_mean": 0.0
+    },
+    {
+      "model": "byte",
+      "sigma": 1.0,
+      "traces": 130,
+      "runs": 30,
+      "full_key_success": 1.0,
+      "ci95": [
+        0.8864829086095221,
+        1.0
+      ],
+      "byte_accuracy": 1.0,
+      "residual_bits_mean": 0.0
+    },
+    {
+      "model": "byte",
+      "sigma": 1.0,
+      "traces": 260,
+      "runs": 30,
+      "full_key_success": 1.0,
+      "ci95": [
+        0.8864829086095221,
+        1.0
+      ],
+      "byte_accuracy": 1.0,
+      "residual_bits_mean": 0.0
+    },
+    {
+      "model": "byte",
+      "sigma": 1.0,
+      "traces": 500,
+      "runs": 12,
+      "full_key_success": 1.0,
+      "ci95": [
+        0.7574992425007574,
+        1.0
+      ],
+      "byte_accuracy": 1.0,
+      "residual_bits_mean": 0.0
+    },
+    {
+      "model": "byte",
+      "sigma": 1.0,
+      "traces": 1000,
+      "runs": 12,
+      "full_key_success": 1.0,
+      "ci95": [
+        0.7574992425007574,
+        1.0
+      ],
+      "byte_accuracy": 1.0,
+      "residual_bits_mean": 0.0
+    },
+    {
+      "model": "byte",
+      "sigma": 2.0,
+      "traces": 9,
+      "runs": 30,
+      "full_key_success": 0.0,
+      "ci95": [
+        0.0,
+        0.113517091390478
+      ],
+      "byte_accuracy": 0.007291666666666667,
+      "residual_bits_mean": 118.96034311998731
+    },
+    {
+      "model": "byte",
+      "sigma": 2.0,
+      "traces": 18,
+      "runs": 30,
+      "full_key_success": 0.0,
+      "ci95": [
+        0.0,
+        0.113517091390478
+      ],
+      "byte_accuracy": 0.01875,
+      "residual_bits_mean": 62.73713029314491
+    },
+    {
+      "model": "byte",
+      "sigma": 2.0,
+      "traces": 36,
+      "runs": 30,
+      "full_key_success": 0.0,
+      "ci95": [
+        0.0,
+        0.113517091390478
+      ],
+      "byte_accuracy": 0.090625,
+      "residual_bits_mean": 21.113627089208403
+    },
+    {
+      "model": "byte",
+      "sigma": 2.0,
+      "traces": 65,
+      "runs": 30,
+      "full_key_success": 0.0,
+      "ci95": [
+        0.0,
+        0.113517091390478
+      ],
+      "byte_accuracy": 0.2552083333333333,
+      "residual_bits_mean": 3.757604965439295
+    },
+    {
+      "model": "byte",
+      "sigma": 2.0,
+      "traces": 130,
+      "runs": 30,
+      "full_key_success": 0.8,
+      "ci95": [
+        0.6269395261897256,
+        0.9049502189759876
+      ],
+      "byte_accuracy": 0.9416666666666667,
+      "residual_bits_mean": 0.2
+    },
+    {
+      "model": "byte",
+      "sigma": 2.0,
+      "traces": 260,
+      "runs": 30,
+      "full_key_success": 1.0,
+      "ci95": [
+        0.8864829086095221,
+        1.0
+      ],
+      "byte_accuracy": 1.0,
+      "residual_bits_mean": 0.0
+    },
+    {
+      "model": "byte",
+      "sigma": 2.0,
+      "traces": 500,
+      "runs": 12,
+      "full_key_success": 1.0,
+      "ci95": [
+        0.7574992425007574,
+        1.0
+      ],
+      "byte_accuracy": 1.0,
+      "residual_bits_mean": 0.0
+    },
+    {
+      "model": "byte",
+      "sigma": 2.0,
+      "traces": 1000,
+      "runs": 12,
+      "full_key_success": 1.0,
+      "ci95": [
+        0.7574992425007574,
+        1.0
+      ],
+      "byte_accuracy": 1.0,
+      "residual_bits_mean": 0.0
+    },
+    {
+      "model": "byte",
+      "sigma": 4.0,
+      "traces": 9,
+      "runs": 30,
+      "full_key_success": 0.0,
+      "ci95": [
+        0.0,
+        0.113517091390478
+      ],
+      "byte_accuracy": 0.003125,
+      "residual_bits_mean": 165.05439625724372
+    },
+    {
+      "model": "byte",
+      "sigma": 4.0,
+      "traces": 18,
+      "runs": 30,
+      "full_key_success": 0.0,
+      "ci95": [
+        0.0,
+        0.113517091390478
+      ],
+      "byte_accuracy": 0.00625,
+      "residual_bits_mean": 134.5361264911924
+    },
+    {
+      "model": "byte",
+      "sigma": 4.0,
+      "traces": 36,
+      "runs": 30,
+      "full_key_success": 0.0,
+      "ci95": [
+        0.0,
+        0.113517091390478
+      ],
+      "byte_accuracy": 0.015625,
+      "residual_bits_mean": 98.86234467287268
+    },
+    {
+      "model": "byte",
+      "sigma": 4.0,
+      "traces": 65,
+      "runs": 30,
+      "full_key_success": 0.0,
+      "ci95": [
+        0.0,
+        0.113517091390478
+      ],
+      "byte_accuracy": 0.03125,
+      "residual_bits_mean": 59.92938292658281
+    },
+    {
+      "model": "byte",
+      "sigma": 4.0,
+      "traces": 130,
+      "runs": 30,
+      "full_key_success": 0.0,
+      "ci95": [
+        0.0,
+        0.113517091390478
+      ],
+      "byte_accuracy": 0.1125,
+      "residual_bits_mean": 18.128927413983252
+    },
+    {
+      "model": "byte",
+      "sigma": 4.0,
+      "traces": 260,
+      "runs": 30,
+      "full_key_success": 0.06666666666666667,
+      "ci95": [
+        0.01847663532769335,
+        0.21323817721072091
+      ],
+      "byte_accuracy": 0.40729166666666666,
+      "residual_bits_mean": 2.430283956542171
+    },
+    {
+      "model": "byte",
+      "sigma": 4.0,
+      "traces": 500,
+      "runs": 12,
+      "full_key_success": 0.9166666666666666,
+      "ci95": [
+        0.6461140782014047,
+        0.9851352905492264
+      ],
+      "byte_accuracy": 0.9583333333333334,
+      "residual_bits_mean": 0.08333333333333333
+    },
+    {
+      "model": "byte",
+      "sigma": 4.0,
+      "traces": 1000,
+      "runs": 12,
+      "full_key_success": 1.0,
+      "ci95": [
+        0.7574992425007574,
+        1.0
+      ],
+      "byte_accuracy": 1.0,
+      "residual_bits_mean": 0.0
+    }
+  ],
+  "thresholds": [
+    {
+      "model": "word",
+      "sigma": 0.0,
+      "traces_for_90pct": 260
+    },
+    {
+      "model": "word",
+      "sigma": 0.5,
+      "traces_for_90pct": 260
+    },
+    {
+      "model": "word",
+      "sigma": 1.0,
+      "traces_for_90pct": 260
+    },
+    {
+      "model": "word",
+      "sigma": 2.0,
+      "traces_for_90pct": 500
+    },
+    {
+      "model": "word",
+      "sigma": 4.0,
+      "traces_for_90pct": 1000
+    },
+    {
+      "model": "byte",
+      "sigma": 0.0,
+      "traces_for_90pct": 18
+    },
+    {
+      "model": "byte",
+      "sigma": 0.5,
+      "traces_for_90pct": 36
+    },
+    {
+      "model": "byte",
+      "sigma": 1.0,
+      "traces_for_90pct": 65
+    },
+    {
+      "model": "byte",
+      "sigma": 2.0,
+      "traces_for_90pct": 260
+    },
+    {
+      "model": "byte",
+      "sigma": 4.0,
+      "traces_for_90pct": 500
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "tree KDF top seed, one derivation (8 uses)",
+      "traces": 8,
+      "rep": 1,
+      "inputs": "seq_b",
+      "model": "word",
+      "sigma": 0.0,
+      "runs": 24,
+      "full_key_success": 0.0,
+      "ci95": [
+        0.0,
+        0.13798057582897535
+      ],
+      "residual_bits_mean": 142.03870553705613
+    },
+    {
+      "name": "tree KDF top seed, one derivation (8 uses)",
+      "traces": 8,
+      "rep": 1,
+      "inputs": "seq_b",
+      "model": "word",
+      "sigma": 1.0,
+      "runs": 24,
+      "full_key_success": 0.0,
+      "ci95": [
+        0.0,
+        0.13798057582897535
+      ],
+      "residual_bits_mean": 145.5550442830391
+    },
+    {
+      "name": "tree KDF top seed, one derivation (8 uses)",
+      "traces": 8,
+      "rep": 1,
+      "inputs": "seq_b",
+      "model": "word",
+      "sigma": 2.0,
+      "runs": 24,
+      "full_key_success": 0.0,
+      "ci95": [
+        0.0,
+        0.13798057582897535
+      ],
+      "residual_bits_mean": 164.8087624727461
+    },
+    {
+      "name": "tree KDF top seed, one derivation (8 uses)",
+      "traces": 8,
+      "rep": 1,
+      "inputs": "seq_b",
+      "model": "byte",
+      "sigma": 0.0,
+      "runs": 24,
+      "full_key_success": 0.0,
+      "ci95": [
+        0.0,
+        0.13798057582897535
+      ],
+      "residual_bits_mean": 8.62051233403979
+    },
+    {
+      "name": "tree KDF top seed, one derivation (8 uses)",
+      "traces": 8,
+      "rep": 1,
+      "inputs": "seq_b",
+      "model": "byte",
+      "sigma": 1.0,
+      "runs": 24,
+      "full_key_success": 0.0,
+      "ci95": [
+        0.0,
+        0.13798057582897535
+      ],
+      "residual_bits_mean": 65.68476965499787
+    },
+    {
+      "name": "tree KDF top seed, one derivation (8 uses)",
+      "traces": 8,
+      "rep": 1,
+      "inputs": "seq_b",
+      "model": "byte",
+      "sigma": 2.0,
+      "runs": 24,
+      "full_key_success": 0.0,
+      "ci95": [
+        0.0,
+        0.13798057582897535
+      ],
+      "residual_bits_mean": 133.7188865453265
+    },
+    {
+      "name": "tree KDF sub-seed, one derivation (9 uses)",
+      "traces": 9,
+      "rep": 1,
+      "inputs": "tree_group",
+      "model": "word",
+      "sigma": 0.0,
+      "runs": 24,
+      "full_key_success": 0.0,
+      "ci95": [
+        0.0,
+        0.13798057582897535
+      ],
+      "residual_bits_mean": 134.02357831261
+    },
+    {
+      "name": "tree KDF sub-seed, one derivation (9 uses)",
+      "traces": 9,
+      "rep": 1,
+      "inputs": "tree_group",
+      "model": "word",
+      "sigma": 1.0,
+      "runs": 24,
+      "full_key_success": 0.0,
+      "ci95": [
+        0.0,
+        0.13798057582897535
+      ],
+      "residual_bits_mean": 142.16237088590483
+    },
+    {
+      "name": "tree KDF sub-seed, one derivation (9 uses)",
+      "traces": 9,
+      "rep": 1,
+      "inputs": "tree_group",
+      "model": "word",
+      "sigma": 2.0,
+      "runs": 24,
+      "full_key_success": 0.0,
+      "ci95": [
+        0.0,
+        0.13798057582897535
+      ],
+      "residual_bits_mean": 154.27088683266638
+    },
+    {
+      "name": "tree KDF sub-seed, one derivation (9 uses)",
+      "traces": 9,
+      "rep": 1,
+      "inputs": "tree_group",
+      "model": "byte",
+      "sigma": 0.0,
+      "runs": 24,
+      "full_key_success": 0.0,
+      "ci95": [
+        0.0,
+        0.13798057582897535
+      ],
+      "residual_bits_mean": 7.1153699528496865
+    },
+    {
+      "name": "tree KDF sub-seed, one derivation (9 uses)",
+      "traces": 9,
+      "rep": 1,
+      "inputs": "tree_group",
+      "model": "byte",
+      "sigma": 1.0,
+      "runs": 24,
+      "full_key_success": 0.0,
+      "ci95": [
+        0.0,
+        0.13798057582897535
+      ],
+      "residual_bits_mean": 52.81921365160056
+    },
+    {
+      "name": "tree KDF sub-seed, one derivation (9 uses)",
+      "traces": 9,
+      "rep": 1,
+      "inputs": "tree_group",
+      "model": "byte",
+      "sigma": 2.0,
+      "runs": 24,
+      "full_key_success": 0.0,
+      "ci95": [
+        0.0,
+        0.13798057582897535
+      ],
+      "residual_bits_mean": 121.12215138555332
+    },
+    {
+      "name": "tree KDF sub-seed, keygen + sign (9 inputs, measured twice)",
+      "traces": 9,
+      "rep": 2,
+      "inputs": "tree_group",
+      "model": "word",
+      "sigma": 0.0,
+      "runs": 24,
+      "full_key_success": 0.0,
+      "ci95": [
+        0.0,
+        0.13798057582897535
+      ],
+      "residual_bits_mean": 133.48897867862914
+    },
+    {
+      "name": "tree KDF sub-seed, keygen + sign (9 inputs, measured twice)",
+      "traces": 9,
+      "rep": 2,
+      "inputs": "tree_group",
+      "model": "word",
+      "sigma": 1.0,
+      "runs": 24,
+      "full_key_success": 0.0,
+      "ci95": [
+        0.0,
+        0.13798057582897535
+      ],
+      "residual_bits_mean": 136.0974600531695
+    },
+    {
+      "name": "tree KDF sub-seed, keygen + sign (9 inputs, measured twice)",
+      "traces": 9,
+      "rep": 2,
+      "inputs": "tree_group",
+      "model": "word",
+      "sigma": 2.0,
+      "runs": 24,
+      "full_key_success": 0.0,
+      "ci95": [
+        0.0,
+        0.13798057582897535
+      ],
+      "residual_bits_mean": 147.20615859372774
+    },
+    {
+      "name": "tree KDF sub-seed, keygen + sign (9 inputs, measured twice)",
+      "traces": 9,
+      "rep": 2,
+      "inputs": "tree_group",
+      "model": "byte",
+      "sigma": 0.0,
+      "runs": 24,
+      "full_key_success": 0.0,
+      "ci95": [
+        0.0,
+        0.13798057582897535
+      ],
+      "residual_bits_mean": 7.625600783698985
+    },
+    {
+      "name": "tree KDF sub-seed, keygen + sign (9 inputs, measured twice)",
+      "traces": 9,
+      "rep": 2,
+      "inputs": "tree_group",
+      "model": "byte",
+      "sigma": 1.0,
+      "runs": 24,
+      "full_key_success": 0.0,
+      "ci95": [
+        0.0,
+        0.13798057582897535
+      ],
+      "residual_bits_mean": 30.30506753502914
+    },
+    {
+      "name": "tree KDF sub-seed, keygen + sign (9 inputs, measured twice)",
+      "traces": 9,
+      "rep": 2,
+      "inputs": "tree_group",
+      "model": "byte",
+      "sigma": 2.0,
+      "runs": 24,
+      "full_key_success": 0.0,
+      "ci95": [
+        0.0,
+        0.13798057582897535
+      ],
+      "residual_bits_mean": 84.62542141185953
+    },
+    {
+      "name": "flat KDF, one derivation (65 uses)",
+      "traces": 65,
+      "rep": 1,
+      "inputs": "seq_b",
+      "model": "word",
+      "sigma": 0.0,
+      "runs": 24,
+      "full_key_success": 0.0,
+      "ci95": [
+        0.0,
+        0.13798057582897535
+      ],
+      "residual_bits_mean": 15.39085076895609
+    },
+    {
+      "name": "flat KDF, one derivation (65 uses)",
+      "traces": 65,
+      "rep": 1,
+      "inputs": "seq_b",
+      "model": "word",
+      "sigma": 1.0,
+      "runs": 24,
+      "full_key_success": 0.0,
+      "ci95": [
+        0.0,
+        0.13798057582897535
+      ],
+      "residual_bits_mean": 20.428943772466585
+    },
+    {
+      "name": "flat KDF, one derivation (65 uses)",
+      "traces": 65,
+      "rep": 1,
+      "inputs": "seq_b",
+      "model": "word",
+      "sigma": 2.0,
+      "runs": 24,
+      "full_key_success": 0.0,
+      "ci95": [
+        0.0,
+        0.13798057582897535
+      ],
+      "residual_bits_mean": 36.39828693430766
+    },
+    {
+      "name": "flat KDF, one derivation (65 uses)",
+      "traces": 65,
+      "rep": 1,
+      "inputs": "seq_b",
+      "model": "byte",
+      "sigma": 0.0,
+      "runs": 24,
+      "full_key_success": 0.0,
+      "ci95": [
+        0.0,
+        0.13798057582897535
+      ],
+      "residual_bits_mean": 4.046188649437282
+    },
+    {
+      "name": "flat KDF, one derivation (65 uses)",
+      "traces": 65,
+      "rep": 1,
+      "inputs": "seq_b",
+      "model": "byte",
+      "sigma": 1.0,
+      "runs": 24,
+      "full_key_success": 0.041666666666666664,
+      "ci95": [
+        0.007393265354805126,
+        0.20242226248842232
+      ],
+      "residual_bits_mean": 4.042544364385184
+    },
+    {
+      "name": "flat KDF, one derivation (65 uses)",
+      "traces": 65,
+      "rep": 1,
+      "inputs": "seq_b",
+      "model": "byte",
+      "sigma": 2.0,
+      "runs": 24,
+      "full_key_success": 0.0,
+      "ci95": [
+        0.0,
+        0.13798057582897535
+      ],
+      "residual_bits_mean": 7.488347456722678
+    },
+    {
+      "name": "flat KDF, keygen + sign (65 inputs, measured twice)",
+      "traces": 65,
+      "rep": 2,
+      "inputs": "seq_b",
+      "model": "word",
+      "sigma": 0.0,
+      "runs": 24,
+      "full_key_success": 0.0,
+      "ci95": [
+        0.0,
+        0.13798057582897535
+      ],
+      "residual_bits_mean": 16.933213401517722
+    },
+    {
+      "name": "flat KDF, keygen + sign (65 inputs, measured twice)",
+      "traces": 65,
+      "rep": 2,
+      "inputs": "seq_b",
+      "model": "word",
+      "sigma": 1.0,
+      "runs": 24,
+      "full_key_success": 0.0,
+      "ci95": [
+        0.0,
+        0.13798057582897535
+      ],
+      "residual_bits_mean": 19.384676841392245
+    },
+    {
+      "name": "flat KDF, keygen + sign (65 inputs, measured twice)",
+      "traces": 65,
+      "rep": 2,
+      "inputs": "seq_b",
+      "model": "word",
+      "sigma": 2.0,
+      "runs": 24,
+      "full_key_success": 0.0,
+      "ci95": [
+        0.0,
+        0.13798057582897535
+      ],
+      "residual_bits_mean": 26.63944993521135
+    },
+    {
+      "name": "flat KDF, keygen + sign (65 inputs, measured twice)",
+      "traces": 65,
+      "rep": 2,
+      "inputs": "seq_b",
+      "model": "byte",
+      "sigma": 0.0,
+      "runs": 24,
+      "full_key_success": 0.0,
+      "ci95": [
+        0.0,
+        0.13798057582897535
+      ],
+      "residual_bits_mean": 4.051572239673768
+    },
+    {
+      "name": "flat KDF, keygen + sign (65 inputs, measured twice)",
+      "traces": 65,
+      "rep": 2,
+      "inputs": "seq_b",
+      "model": "byte",
+      "sigma": 1.0,
+      "runs": 24,
+      "full_key_success": 0.041666666666666664,
+      "ci95": [
+        0.007393265354805126,
+        0.20242226248842232
+      ],
+      "residual_bits_mean": 4.044338894464013
+    },
+    {
+      "name": "flat KDF, keygen + sign (65 inputs, measured twice)",
+      "traces": 65,
+      "rep": 2,
+      "inputs": "seq_b",
+      "model": "byte",
+      "sigma": 2.0,
+      "runs": 24,
+      "full_key_success": 0.041666666666666664,
+      "ci95": [
+        0.007393265354805126,
+        0.20242226248842232
+      ],
+      "residual_bits_mean": 4.413844854438647
+    },
+    {
+      "name": "Merkle master seed h=10, flat (65 x 1024 = 66,560 uses; simulated with 1000)",
+      "traces": 1000,
+      "rep": 1,
+      "inputs": "ab",
+      "model": "word",
+      "sigma": 0.0,
+      "runs": 8,
+      "full_key_success": 1.0,
+      "ci95": [
+        0.6755843804891231,
+        1.0
+      ],
+      "residual_bits_mean": 0.0
+    },
+    {
+      "name": "Merkle master seed h=10, flat (65 x 1024 = 66,560 uses; simulated with 1000)",
+      "traces": 1000,
+      "rep": 1,
+      "inputs": "ab",
+      "model": "word",
+      "sigma": 1.0,
+      "runs": 8,
+      "full_key_success": 1.0,
+      "ci95": [
+        0.6755843804891231,
+        1.0
+      ],
+      "residual_bits_mean": 0.0
+    },
+    {
+      "name": "Merkle master seed h=10, flat (65 x 1024 = 66,560 uses; simulated with 1000)",
+      "traces": 1000,
+      "rep": 1,
+      "inputs": "ab",
+      "model": "word",
+      "sigma": 2.0,
+      "runs": 8,
+      "full_key_success": 1.0,
+      "ci95": [
+        0.6755843804891231,
+        1.0
+      ],
+      "residual_bits_mean": 0.0
+    },
+    {
+      "name": "Merkle master seed h=10, flat (65 x 1024 = 66,560 uses; simulated with 1000)",
+      "traces": 1000,
+      "rep": 1,
+      "inputs": "ab",
+      "model": "byte",
+      "sigma": 0.0,
+      "runs": 8,
+      "full_key_success": 1.0,
+      "ci95": [
+        0.6755843804891231,
+        1.0
+      ],
+      "residual_bits_mean": 0.0
+    },
+    {
+      "name": "Merkle master seed h=10, flat (65 x 1024 = 66,560 uses; simulated with 1000)",
+      "traces": 1000,
+      "rep": 1,
+      "inputs": "ab",
+      "model": "byte",
+      "sigma": 1.0,
+      "runs": 8,
+      "full_key_success": 1.0,
+      "ci95": [
+        0.6755843804891231,
+        1.0
+      ],
+      "residual_bits_mean": 0.0
+    },
+    {
+      "name": "Merkle master seed h=10, flat (65 x 1024 = 66,560 uses; simulated with 1000)",
+      "traces": 1000,
+      "rep": 1,
+      "inputs": "ab",
+      "model": "byte",
+      "sigma": 2.0,
+      "runs": 8,
+      "full_key_success": 1.0,
+      "ci95": [
+        0.6755843804891231,
+        1.0
+      ],
+      "residual_bits_mean": 0.0
+    },
+    {
+      "name": "forward tree: every secret absorbed once (1 trace)",
+      "traces": 1,
+      "rep": 1,
+      "inputs": "ab",
+      "model": "word",
+      "sigma": 0.0,
+      "runs": 24,
+      "full_key_success": 0.0,
+      "ci95": [
+        0.0,
+        0.13798057582897535
+      ],
+      "residual_bits_mean": 209.8714947029882
+    },
+    {
+      "name": "forward tree: every secret absorbed once (1 trace)",
+      "traces": 1,
+      "rep": 1,
+      "inputs": "ab",
+      "model": "word",
+      "sigma": 1.0,
+      "runs": 24,
+      "full_key_success": 0.0,
+      "ci95": [
+        0.0,
+        0.13798057582897535
+      ],
+      "residual_bits_mean": 211.4711840318574
+    },
+    {
+      "name": "forward tree: every secret absorbed once (1 trace)",
+      "traces": 1,
+      "rep": 1,
+      "inputs": "ab",
+      "model": "word",
+      "sigma": 2.0,
+      "runs": 24,
+      "full_key_success": 0.0,
+      "ci95": [
+        0.0,
+        0.13798057582897535
+      ],
+      "residual_bits_mean": 213.0153434229816
+    },
+    {
+      "name": "forward tree: every secret absorbed once (1 trace)",
+      "traces": 1,
+      "rep": 1,
+      "inputs": "ab",
+      "model": "byte",
+      "sigma": 0.0,
+      "runs": 24,
+      "full_key_success": 0.0,
+      "ci95": [
+        0.0,
+        0.13798057582897535
+      ],
+      "residual_bits_mean": 146.47929112136214
+    },
+    {
+      "name": "forward tree: every secret absorbed once (1 trace)",
+      "traces": 1,
+      "rep": 1,
+      "inputs": "ab",
+      "model": "byte",
+      "sigma": 1.0,
+      "runs": 24,
+      "full_key_success": 0.0,
+      "ci95": [
+        0.0,
+        0.13798057582897535
+      ],
+      "residual_bits_mean": 176.71242235362055
+    },
+    {
+      "name": "forward tree: every secret absorbed once (1 trace)",
+      "traces": 1,
+      "rep": 1,
+      "inputs": "ab",
+      "model": "byte",
+      "sigma": 2.0,
+      "runs": 24,
+      "full_key_success": 0.0,
+      "ci95": [
+        0.0,
+        0.13798057582897535
+      ],
+      "residual_bits_mean": 192.72500981776057
+    },
+    {
+      "name": "forward tree: absorbed once, measured twice (2 traces)",
+      "traces": 2,
+      "rep": 1,
+      "inputs": "ab",
+      "model": "word",
+      "sigma": 0.0,
+      "runs": 24,
+      "full_key_success": 0.0,
+      "ci95": [
+        0.0,
+        0.13798057582897535
+      ],
+      "residual_bits_mean": 203.69870122443214
+    },
+    {
+      "name": "forward tree: absorbed once, measured twice (2 traces)",
+      "traces": 2,
+      "rep": 1,
+      "inputs": "ab",
+      "model": "word",
+      "sigma": 1.0,
+      "runs": 24,
+      "full_key_success": 0.0,
+      "ci95": [
+        0.0,
+        0.13798057582897535
+      ],
+      "residual_bits_mean": 208.00223731416963
+    },
+    {
+      "name": "forward tree: absorbed once, measured twice (2 traces)",
+      "traces": 2,
+      "rep": 1,
+      "inputs": "ab",
+      "model": "word",
+      "sigma": 2.0,
+      "runs": 24,
+      "full_key_success": 0.0,
+      "ci95": [
+        0.0,
+        0.13798057582897535
+      ],
+      "residual_bits_mean": 206.6086036894776
+    },
+    {
+      "name": "forward tree: absorbed once, measured twice (2 traces)",
+      "traces": 2,
+      "rep": 1,
+      "inputs": "ab",
+      "model": "byte",
+      "sigma": 0.0,
+      "runs": 24,
+      "full_key_success": 0.0,
+      "ci95": [
+        0.0,
+        0.13798057582897535
+      ],
+      "residual_bits_mean": 75.70919257273806
+    },
+    {
+      "name": "forward tree: absorbed once, measured twice (2 traces)",
+      "traces": 2,
+      "rep": 1,
+      "inputs": "ab",
+      "model": "byte",
+      "sigma": 1.0,
+      "runs": 24,
+      "full_key_success": 0.0,
+      "ci95": [
+        0.0,
+        0.13798057582897535
+      ],
+      "residual_bits_mean": 140.35359580769065
+    },
+    {
+      "name": "forward tree: absorbed once, measured twice (2 traces)",
+      "traces": 2,
+      "rep": 1,
+      "inputs": "ab",
+      "model": "byte",
+      "sigma": 2.0,
+      "runs": 24,
+      "full_key_success": 0.0,
+      "ci95": [
+        0.0,
+        0.13798057582897535
+      ],
+      "residual_bits_mean": 177.55330791756262
+    }
+  ],
+  "seconds": 27.57059931755066,
+  "caps": {
+    "tree_per_secret_derivation": 9,
+    "tree_keygen_plus_sign": 18,
+    "flat_per_derivation": 65,
+    "flat_keygen_plus_sign": 130,
+    "merkle_h10_master": 66560
+  }
+}

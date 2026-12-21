@@ -1,0 +1,9 @@
+# WOTS+BC Sigma — final synthetic controls
+
+The public name, executable and module names change; the historical wire magic and parameter-domain bytes deliberately remain unchanged for compatibility. DSAW-pi is a separate cited construction, not a synonym. Historical results and provenance are immutable; renamed source hashes cannot be represented as the original execution hashes.
+
+Seeds 100–119, 100 target bytes per seed, sigma=1. Context factorial: b=3,1,0 crossed with 64,65,67 nested observations, aligned/jitter, template. Common random numbers for device, profiling keys, target keys, addresses, noise and shifts. All profiles use addresses 0–66; non-native schedules are synthetic controls. This does not measure grinding or physical leakage.
+
+Training factorial: b=1, 65 observations, 30k/60k nested training examples, aligned/jitter augmentation, MLP/CNN/Transformer, both evaluation conditions; template at each size. Independent 6000 validation examples, AdamW fixed LR 0.002, max 40 epochs, patience 5, restore lowest validation BCE. Training and validation curves saved. This changes optimization as well as profile size relative to historical results; no causal attribution to historical differences alone. 240 fits total. Primary seed-level contrasts: template b1 minus b3 at 65 aligned; b0 minus b3 at 65 aligned; 67 minus 64 at b1 aligned; Transformer augmented minus aligned at 60k jitter; Transformer 60k minus 30k augmented jitter; Transformer minus template at 60k augmented jitter. Mean log2(rank+1), two-sided exact sign tests with Holm over six contrasts. All other comparisons descriptive. No external preregistration.
+
+Run from root: `python tools/run_final_controls.py --quick`, then `python tools/run_final_controls.py`, then `python tools/analyze_final_controls.py`. Do not overwrite historical reports. Full results are required before revising conclusions.

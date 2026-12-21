@@ -1,0 +1,16 @@
+{
+  "sources": {
+    "ai/final_controls.py": "dba663f22ed372c39ec31f1b6e05d56d5890d6ac0de7c98e3b290235e1bf15ce",
+    "ai/confirmatory.py": "a3f4cc79ae572d4d2f906249cfa6654a62332b25868545c251a414fc51d2ab9a",
+    "ai/wotsbc_ai.py": "1bb57bff5008454eb5c8854b411ced55e8bad9143becb0099ee83ad92255f578",
+    "tools/run_final_controls.py": "32c93d3107f79c77d6a2ccde5a6cbb15ee6cbb77398e4b9b2c534835a8516ac1",
+    "tools/analyze_final_controls.py": "79d5f26f70c52a1a96d4f30957fc6b1516ab4463e782ab920fc9a9ff15c6757b",
+    "FINAL_CONTROLS_PROTOCOL.md": "f1cbbe099557976082c04634dcc494ad67b22b516e3979ea4b6ec05dd362f433"
+  },
+  "python": "3.15.2 (main, Nov 24 2026, 17:00:04) [Clang 23.1.3 ]",
+  "platform": "Linux-7.3.6+deb14-amd64-x86_64-with-glibc2.43",
+  "numpy": "2.5.5",
+  "torch": "2.15.0+cu132",
+  "device": "NVIDIA GeForce RTX 4060 Ti",
+  "quick": false
+}
